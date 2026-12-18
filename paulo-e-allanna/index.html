@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta name="theme-color" content="#32191e">
+
+  <meta
+    name="description"
+    content="Nossa história, nossas lembranças e tudo aquilo que ainda queremos viver juntos. Um livro feito com carinho por Paulo para Allanna."
+  >
+
+  <meta name="author" content="Paulo">
+
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- COMPARTILHAMENTO -->
+
+  <meta property="og:type" content="website">
+
+  <meta
+    property="og:title"
+    content="Paulo & Allanna — Nossa História"
+  >
+
+  <meta
+    property="og:description"
+    content="Cada página, uma lembrança. Cada lembrança, um motivo para amar."
+  >
+
+  <meta
+    property="og:image"
+    content="assets/images/capa.jpeg"
+  >
+
+  <title>Paulo & Allanna | Nossa História</title>
+
+  <!-- ÍCONE DA PÁGINA -->
+
+  <link
+    rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>♥</text></svg>"
+  >
+
+  <!-- OTIMIZAÇÃO DAS FONTES -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- ESTILIZAÇÃO -->
+
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+
+  <main class="book-container" id="mainContent">
+
+    <!-- =========================
+         CAPA DO LIVRO
+    ========================== -->
+
+    <section
+      class="book-cover"
+      id="bookCover"
+      aria-label="Capa do livro Paulo e Allanna"
+    >
+
+      <div class="cover-border">
+
+        <div class="decoration" aria-hidden="true">
+          ✦ ❦ ✦
+        </div>
+
+        <p class="cover-subtitle">
+          UMA HISTÓRIA DE AMOR
+        </p>
+
+        <!-- FOTOGRAFIA DA CAPA -->
+
+        <div class="cover-photo-frame">
+
+          <img
+            src="assets/images/capa.jpeg"
+            alt="Fotografia de Paulo e Allanna"
+            class="cover-photo"
+            fetchpriority="high"
+          >
+
+        </div>
+
+        <div class="heart" aria-hidden="true">
+          ♥
+        </div>
+
+        <h1>
+          Paulo <span>&</span> Allanna
+        </h1>
+
+        <div class="gold-line" aria-hidden="true"></div>
+
+        <p class="cover-description">
+          Cada página, uma lembrança.<br>
+          Cada lembrança, um motivo para amar.
+        </p>
+
+        <div class="cover-date">
+          DESDE 23 DE MARÇO DE 2026
+        </div>
+
+        <!-- BOTÃO PARA ABRIR O LIVRO -->
+
+        <button
+          class="open-book"
+          id="openBook"
+          type="button"
+          aria-controls="book"
+        >
+          Abrir nossa história
+          <span aria-hidden="true">→</span>
+        </button>
+
+        <div class="decoration" aria-hidden="true">
+          ✦ ❦ ✦
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         LIVRO ABERTO
+    ========================== -->
+
+    <section
+      class="book"
+      id="book"
+      aria-label="Livro com a nossa história"
+      hidden
+    >
+
+      <div
+        class="book-spread"
+        id="bookSpread"
+      >
+
+        <!-- PÁGINA ESQUERDA -->
+
+        <article
+          class="page left-page"
+          id="leftPage"
+          aria-label="Página esquerda"
+        >
+
+          <div
+            class="page-content"
+            id="leftContent"
+          ></div>
+
+          <span
+            class="page-number"
+            id="leftNumber"
+            aria-hidden="true"
+          ></span>
+
+        </article>
+
+
+        <!-- PÁGINA DIREITA -->
+
+        <article
+          class="page right-page"
+          id="rightPage"
+          aria-label="Página direita"
+        >
+
+          <div
+            class="page-content"
+            id="rightContent"
+          ></div>
+
+          <span
+            class="page-number"
+            id="rightNumber"
+            aria-hidden="true"
+          ></span>
+
+        </article>
+
+      </div>
+
+
+      <!-- =========================
+           CONTROLES DO LIVRO
+      ========================== -->
+
+      <nav
+        class="book-navigation"
+        aria-label="Controles de navegação do livro"
+      >
+
+        <button
+          id="previousPage"
+          class="nav-button"
+          type="button"
+          disabled
+          aria-label="Voltar para a página anterior"
+        >
+          ← Anterior
+        </button>
+
+        <span
+          id="pageIndicator"
+          aria-live="polite"
+          aria-label="Página atual"
+        >
+          1 / 19
+        </span>
+
+        <button
+          id="nextPage"
+          class="nav-button"
+          type="button"
+          aria-label="Avançar para a próxima página"
+        >
+          Próxima →
+        </button>
+
+      </nav>
+
+
+      <!-- EXTRAS INTERATIVOS -->
+
+      <div class="book-extras" aria-label="Recursos especiais do livro">
+        <button id="openTimerModal" class="extra-pill" type="button">
+          ⏳ Tempo juntos
+        </button>
+        <button id="openTocModal" class="extra-pill" type="button">
+          📑 Sumário
+        </button>
+        <button id="openLettersModal" class="extra-pill" type="button">
+          ✉ Abra quando...
+        </button>
+        <button id="openJarModal" class="extra-pill" type="button">
+          🫙 Pote de motivos
+        </button>
+        <button id="toggleMusicBtn" class="extra-pill" type="button" aria-pressed="false">
+          🎵 Música
+        </button>
+      </div>
+
+
+      <!-- VOLTAR PARA A CAPA -->
+
+      <button
+        class="back-cover"
+        id="backCover"
+        type="button"
+      >
+        ♥ Voltar à capa
+      </button>
+
+    </section>
+
+  </main>
+
+
+  <!-- MODAL DE RECURSOS ESPECIAIS -->
+
+  <div class="love-modal-backdrop" id="loveModalBackdrop" hidden>
+    <div
+      class="love-modal"
+      id="loveModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="loveModalTitle"
+    >
+      <button
+        type="button"
+        class="love-modal-close"
+        id="closeLoveModal"
+        aria-label="Fechar janela"
+      >
+        ✕
+      </button>
+      <h2 id="loveModalTitle"></h2>
+      <div id="loveModalBody"></div>
+    </div>
+  </div>
+
+
+  <!-- MÚSICA DE FUNDO -->
+
+  <audio id="bgMusic" src="file:///H:/paulo-e-allanna/assets/audio/musica.mp3" loop preload="metadata"></audio>
+
+
+  <!-- =========================
+       JAVASCRIPT
+  ========================== -->
+
+  <script src="js/script.js" defer></script>
+
+</body>
+</html>
